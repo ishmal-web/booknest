@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">booknest</string>
+
+    <string-array name="book_titles">
+        <item>Java Programming</item>
+        <item>Python Basics</item>
+        <item>Computer Networks</item>
+        <item>Database Systems</item>
+        <item>English Grammar</item>
+        <item>Islamic Studies</item>
+        <item>General Knowledge</item>
+        <item>Operating Systems</item>
+    </string-array>
+
+    <string-array name="book_authors">
+        <item>Herbert Schildt</item>
+        <item>Eric Matthes</item>
+        <item>Andrew Tanenbaum</item>
+        <item>Abraham Silberschatz</item>
+        <item>Wren and Martin</item>
+        <item>Various Authors</item>
+        <item>Various Authors</item>
+        <item>William Stallings</item>
+    </string-array>
+
+</resources>

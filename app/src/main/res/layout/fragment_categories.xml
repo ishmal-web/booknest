@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Book Categories"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:textColor="#1565C0"
+        android:gravity="center"/>
+
+    <Button
+        android:id="@+id/catComputer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Computer Science"
+        android:layout_marginTop="25dp"/>
+
+    <Button
+        android:id="@+id/catLiterature"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Literature"/>
+
+    <Button
+        android:id="@+id/catIslamic"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Islamic Studies"/>
+
+    <Button
+        android:id="@+id/catGeneral"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="General Knowledge"/>
+
+</LinearLayout>
